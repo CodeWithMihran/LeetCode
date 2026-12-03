@@ -630,6 +630,7 @@ Maintain consistency in daily practice
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMihran/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/CodeWithMihran/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/CodeWithMihran/LeetCode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/CodeWithMihran/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -884,6 +885,7 @@ Maintain consistency in daily practice
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/CodeWithMihran/LeetCode/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/CodeWithMihran/LeetCode/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/CodeWithMihran/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMihran/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/CodeWithMihran/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/CodeWithMihran/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/CodeWithMihran/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -964,6 +966,7 @@ Maintain consistency in daily practice
 | [0301-remove-invalid-parentheses](https://github.com/CodeWithMihran/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/CodeWithMihran/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/CodeWithMihran/LeetCode/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMihran/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/CodeWithMihran/LeetCode/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/CodeWithMihran/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1306-jump-game-iii](https://github.com/CodeWithMihran/LeetCode/tree/main/1306-jump-game-iii/) | Medium |
@@ -1034,6 +1037,7 @@ Maintain consistency in daily practice
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMihran/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/CodeWithMihran/LeetCode/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -1158,4 +1162,8 @@ Maintain consistency in daily practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/CodeWithMihran/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMihran/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
